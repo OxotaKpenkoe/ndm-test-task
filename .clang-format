@@ -1,0 +1,33 @@
+---
+Language: Cpp
+BasedOnStyle: Google
+
+ColumnLimit: 100
+
+DerivePointerAlignment: false
+PointerAlignment: Right
+ReferenceAlignment: Right
+
+SortIncludes: CaseSensitive
+IncludeBlocks: Preserve
+
+ReflowComments: false
+AlignTrailingComments:
+  Kind: Leave
+  OverEmptyLines: 0
+
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: All
+
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+AccessModifierOffset: -1
+NamespaceIndentation: None
+BreakBeforeBraces: Attach
+SpaceBeforeParens: ControlStatements
+InsertNewlineAtEOF: true
+KeepEmptyLinesAtTheStartOfBlocks: false
+MaxEmptyLinesToKeep: 1

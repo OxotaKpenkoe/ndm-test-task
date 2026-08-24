@@ -1,0 +1,12 @@
+# сборка
+build/
+*.o
+*.d
+*.a
+
+# редакторы / ОС
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
